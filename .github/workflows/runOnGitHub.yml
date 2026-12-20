@@ -17,11 +17,4 @@ jobs:
         with:
           java-version: 8
 
-      # Execute Gradle commands in GitHub Actions workflows
-      # => https://github.com/marketplace/actions/gradle-command
-      - uses: eskatos/gradle-command-action@b3afdc78a7849557ab26e243ccf07548086da025 # v1
-        with:
-          arguments: runOnGitHub
-          wrapper-cache-enabled: true
-          dependencies-cache-enabled: true
-          configuration-cache-enabled: true
+      - run: ./gradlew runOnGitHub
